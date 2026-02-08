@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviator Lite</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Container compacto como na foto */
+        .card {
+            background-color: #0a0a0a;
+            border-radius: 20px;
+            padding: 35px 20px;
+            width: 100%;
+            max-width: 360px;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(255, 204, 0, 0.05);
+        }
+
+        h1 {
+            color: #FFCC00; /* Amarelo Aviator */
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        p {
+            font-size: 13px;
+            color: #b0b0b0;
+            line-height: 1.4;
+            margin-bottom: 30px;
+            padding: 0 10px;
+        }
+
+        /* BOTÃO PROFISSIONAL E COMPACTO */
+        .btn {
+            display: block;
+            background-color: #5cb85c; /* Verde da foto */
+            color: #fff;
+            text-decoration: none;
+            padding: 18px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            animation: pulse-glow 1.5s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(92, 184, 92, 0.7); }
+            70% { transform: scale(1.02); box-shadow: 0 0 0 10px rgba(92, 184, 92, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(92, 184, 92, 0); }
+        }
+
+        /* BARRA INFERIOR */
+        .footer-bar {
+            position: fixed;
+            bottom: 25px;
+            background: #0a0a0a;
+            width: 90%;
+            max-width: 380px;
+            padding: 12px;
+            border-radius: 15px;
+            font-size: 12px;
+            border-left: 3px solid #FFCC00;
+        }
+
+        .highlight { color: #5cb85c; font-weight: bold; }
+        .gold { color: #FFCC00; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>AVIATOR</h1>
+        <h2>REGISTE-SE AGORA</h2>
+        <p>
+            Receba até 5.000 MT em Bónus de Boas-Vindas. Crie a sua conta agora e garanta 25 apostas grátis com 100% de bónus no primeiro depósito.
+        </p>
+        <a href="https://www.megagamelive.com/affiliates/?btag=2115347" class="btn">
+            REGISTAR SE AGORA
+        </a>
+    </div>
+
+    <div class="footer-bar">
+        <span id="random-user"><span class="highlight">Ricardo Gomes</span> acabou de se registrar e recebeu <span class="gold">25 Voos Grátis</span></span>
+    </div>
+
+    <script>
+        const nomes = ["Artur M.", "Sérgio B.", "Lucinda F.", "Mateus P.", "Adelino G."];
+        setInterval(() => {
+            const nome = nomes[Math.floor(Math.random() * nomes.length)];
+            document.getElementById('random-user').innerHTML = `<span class="highlight">${nome}</span> acabou de se registrar e recebeu <span class="gold">25 Voos Grátis</span>`;
+        }, 4000);
+    </script>
+
+</body>
+</html>
